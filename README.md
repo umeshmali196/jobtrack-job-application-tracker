@@ -354,15 +354,6 @@ The assessment requires the **Code0 VS Code extension**. I installed it, used it
 | Screenshots of prompts, answers and checks | [`docs/code0/`](docs/code0/) |
 | Task notes written by the extension itself | [`.code0/tasks/`](.code0/tasks/) |
 
-### Activities
-
-| # | Category | Task | Pull request |
-|---|---|---|---|
-| 1 | Application understanding | Analysed the JWT authentication flow end to end | #1 |
-| 2 | Debugging | TODO | TODO |
-| 3 | API creation | Added a protected `PUT /api/auth/me` endpoint to update the user's name | TODO |
-| 4 | TODO | TODO | TODO |
-| 5 | TODO | TODO | TODO |
 ## 12. Author
 
 **Umesh Mahajan**: [GitHub @umeshmali196](https://github.com/umeshmali196)
