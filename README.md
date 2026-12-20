@@ -273,23 +273,19 @@ Allowed `jobType` values: `Full-time`, `Part-time`, `Internship`, `Contract`.
 
 ## 8. Screenshots and demo
 
-<!-- TODO: take these screenshots from your running app, save them in docs/screenshots/ with these names, then delete this comment and the TODO line below -->
-
-**TODO: add screenshots and the demo link before submitting.**
-
 **Demo video:** TODO: paste your 2 to 3 minute video link here (Google Drive "anyone with the link" or unlisted YouTube).
 
 | Screen | Image |
 |---|---|
-| Login | ![Login](docs/screenshots/01-login.png) |
-| Dashboard (light) | ![Dashboard light](docs/screenshots/02-dashboard-light.png) |
-| Dashboard (dark) | ![Dashboard dark](docs/screenshots/03-dashboard-dark.png) |
-| Applications with filters | ![Applications](docs/screenshots/04-applications.png) |
-| Add / edit application | ![Add application](docs/screenshots/05-add-application.png) |
-| Analytics | ![Analytics](docs/screenshots/06-analytics.png) |
-| Admin overview | ![Admin overview](docs/screenshots/07-admin-overview.png) |
-| User management | ![Admin users](docs/screenshots/08-admin-users.png) |
-| Mobile view with menu drawer | ![Mobile](docs/screenshots/09-mobile.png) |
+| Login | ![Login](docs/screenshots/login.jpeg) |
+| Dashboard (light) | ![Dashboard light](docs/screenshots/dashboard-light.png.jpeg) |
+| Dashboard (dark) | ![Dashboard dark](docs/screenshots/dashboard-dark.png.jpeg) |
+| Applications with filters | ![Applications](docs/screenshots/applications.png.jpeg) |
+| Add / edit application | ![Add application](docs/screenshots/add-application.png.jpeg) |
+| Analytics | ![Analytics](docs/screenshots/analytics.png.jpeg) |
+| Admin overview | ![Admin overview](docs/screenshots/admin-overview.png.jpeg) |
+| User management | ![Admin users](docs/screenshots/admin-users.png.jpeg) |
+| Mobile view with menu drawer | ![Mobile](docs/screenshots/mobile.png.jpeg) |
 
 ---
 
