@@ -1,5 +1,9 @@
 # JobTrack: Job Application Tracker
 
+JobTrack is a full-stack MERN (MongoDB, Express.js, React.js, and Node.js) web application designed to help job seekers efficiently manage and track their job applications in one centralized platform.
+The application allows users to record job applications, monitor application statuses, manage company and job details, and analyze their job search progress through an interactive dashboard and analytics.
+JobTrack provides a user-friendly interface with authentication, role-based access control, application management, data visualization, and responsive design to make the job search process more organized and efficient.
+
 > Built for the **Frigga Cloud Labs – Software Developer Intern** technical assessment.
 
 ## Table of contents
