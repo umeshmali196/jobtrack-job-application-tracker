@@ -363,36 +363,6 @@ The assessment requires the **Code0 VS Code extension**. I installed it, used it
 | 3 | API creation | Added a protected `PUT /api/auth/me` endpoint to update the user's name | TODO |
 | 4 | TODO | TODO | TODO |
 | 5 | TODO | TODO | TODO |
-
-<!-- TODO: the assessment asks for 3 to 5 activities. Delete the rows you do not complete. -->
-
-### Activity 1: Understanding the authentication flow
-
-- **What I asked Code0:** to explain the JWT authentication flow across the backend and frontend, with file paths.
-- **How it helped:** TODO (what it explained that was useful; one or two sentences in your own words).
-- **What I independently verified:** I reviewed the source files it referred to and checked the browser's Local Storage and request headers. TODO: add the specifics you confirmed (for example the token expiry value and storage key) and anything Code0 got wrong or missed.
-- **Final outcome:** [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md), a short architecture note about authentication. Evidence: `docs/code0/01-*`.
-
-### Activity 2: TODO title
-
-- **What I asked Code0:** TODO
-- **How it helped:** TODO
-- **What I independently verified:** TODO (the commands you ran and the results you saw)
-- **Final outcome:** TODO
-
-### Activity 3: Profile update endpoint
-
-- **What I asked Code0:** to add a protected `PUT /api/auth/me` that updates only the user's name, validated to 2 to 50 characters with express-validator, returning the same shape as `GET /api/auth/me`.
-- **How it helped:** TODO
-- **What I independently verified:** TODO (for example: email and role in the body are ignored; no token gives 401; one-letter name gives 400; the change is visible in MongoDB)
-- **Final outcome:** TODO
-
-### Activity 4 and 5 (if completed)
-
-TODO: use the same four headings for each activity.
-
----
-
 ## 12. Author
 
 **Umesh Mahajan**: [GitHub @umeshmali196](https://github.com/umeshmali196)
