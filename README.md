@@ -352,8 +352,3 @@ The assessment requires the **Code0 VS Code extension**. I installed it, used it
 | Screenshots of prompts, answers and checks | [`docs/code0/`](docs/code0/) |
 | Task notes written by the extension itself | [`.code0/tasks/`](.code0/tasks/) |
 
-## 12. Author
-
-**Umesh Mahajan**: [GitHub @umeshmali196](https://github.com/umeshmali196)
-
-Submitted for the Software Developer Intern technical assessment, Frigga Cloud Labs.
