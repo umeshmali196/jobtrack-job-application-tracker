@@ -1,0 +1,25 @@
+/* Analytics (also uses the shared grid/card styles from Dashboard.css) */
+.stats-grid.four { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1100px) { .stats-grid.four { grid-template-columns: repeat(2, 1fr); } }
+
+.charts-grid:not(.even) { grid-template-columns: 2fr 1fr; }
+@media (max-width: 1100px) { .charts-grid:not(.even) { grid-template-columns: 1fr; } }
+
+.legend { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 10px; }
+.legend li { display: flex; align-items: center; justify-content: space-between; }
+.legend span { display: flex; align-items: center; gap: 8px; color: var(--text-muted); font-weight: 500; }
+.legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+
+.segmented {
+  display: inline-flex; padding: 3px; gap: 2px;
+  background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-sm);
+}
+.segmented button {
+  height: 32px; padding: 0 14px; border: 0; border-radius: 6px;
+  background: transparent; color: var(--text-muted); font-weight: 600; font-size: 13px;
+}
+.segmented button.active { background: var(--surface); color: var(--text); box-shadow: var(--shadow-sm); }
+
+.note-card { display: flex; gap: 12px; padding: 16px 18px; color: var(--text-muted); font-size: 13px; }
+.note-card svg { flex-shrink: 0; margin-top: 2px; color: var(--primary); }
+.note-card strong { color: var(--text); }

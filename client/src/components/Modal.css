@@ -1,0 +1,46 @@
+.modal-backdrop {
+  position: fixed; inset: 0; z-index: 120; display: grid; place-items: center; padding: 20px;
+  background: rgba(8, 12, 28, 0.6); animation: fade 0.15s ease;
+}
+.modal {
+  width: 100%; max-width: 640px; max-height: calc(100vh - 40px);
+  display: flex; flex-direction: column; overflow: hidden;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);
+  animation: rise 0.18s ease;
+}
+.modal-sm { max-width: 420px; }
+.modal-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 22px 24px 4px; }
+.modal-head h2 { font-size: 19px; letter-spacing: -0.02em; }
+.modal-head p { color: var(--text-muted); margin-top: 2px; }
+.modal-body { padding: 18px 24px; overflow-y: auto; }
+.modal-foot { display: flex; justify-content: flex-end; gap: 10px; padding: 14px 24px 20px; border-top: 1px solid var(--border); }
+
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-grid .full { grid-column: 1 / -1; }
+.field .input.plain { padding: 0 14px; }
+.field select.input.plain {
+  appearance: none; padding-right: 36px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%239ca3af' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 12px center;
+}
+textarea.input.plain { height: auto; min-height: 96px; padding: 12px 14px; resize: vertical; line-height: 1.5; }
+.field .input.invalid { border-color: var(--danger); }
+.field-counter { align-self: flex-end; font-size: 11px; color: var(--text-faint); }
+
+.confirm-body { display: grid; justify-items: center; text-align: center; gap: 8px; padding: 28px 24px 8px; }
+.confirm-icon {
+  width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--danger-soft); color: var(--danger); margin-bottom: 6px;
+}
+.confirm-body h2 { font-size: 18px; }
+.confirm-body p { color: var(--text-muted); }
+
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes rise { from { opacity: 0; transform: translateY(10px) scale(0.98); } to { opacity: 1; transform: none; } }
+
+@media (max-width: 640px) {
+  .form-grid { grid-template-columns: 1fr; }
+  .modal-backdrop { padding: 10px; align-items: end; }
+  .modal { max-height: calc(100vh - 20px); }
+}

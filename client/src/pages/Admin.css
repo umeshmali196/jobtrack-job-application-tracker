@@ -1,0 +1,28 @@
+/* Admin pages */
+.sidebar { overflow-y: auto; }
+
+.badge.role-admin { --tone: #8b5cf6; text-transform: capitalize; }
+.badge.role-user { --tone: var(--text-muted); text-transform: capitalize; }
+
+.user-cell-text { display: flex; flex-direction: column; min-width: 0; }
+.user-cell-text span { font-size: 12px; color: var(--text-muted); }
+.you-tag {
+  margin-left: 8px; padding: 1px 8px; border-radius: 999px; font-size: 11px; font-weight: 600;
+  color: var(--primary-text); background: var(--primary-soft);
+}
+
+.user-list { list-style: none; margin: 0; padding: 0 22px 8px; }
+.user-list li { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-top: 1px solid var(--border); }
+.user-list-text { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.user-list-text span { font-size: 12px; color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; }
+.user-list-date { color: var(--text-muted); font-size: 13px; white-space: nowrap; min-width: 92px; text-align: right; }
+
+.muted-note { color: var(--text-muted); padding: 40px 0; text-align: center; }
+
+.missing-api { display: grid; justify-items: center; gap: 8px; text-align: center; padding: 36px 24px; margin-bottom: 20px; border-style: dashed; }
+.missing-api h3 { font-size: 17px; }
+.missing-api p { color: var(--text-muted); max-width: 520px; }
+.missing-api ul { text-align: left; color: var(--text-muted); margin: 6px 0 0; padding-left: 18px; display: grid; gap: 4px; }
+.missing-api code { padding: 1px 6px; border-radius: 6px; background: var(--surface-2); border: 1px solid var(--border); font-size: 12px; color: var(--text); }
+
+@media (max-width: 560px) { .user-list-date { display: none; } }

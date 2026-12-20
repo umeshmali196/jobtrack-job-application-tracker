@@ -1,0 +1,37 @@
+/* Global theme polish: native controls, autofill, smooth transitions, layout tweaks */
+:root { color-scheme: light; }
+[data-theme="dark"] { color-scheme: dark; }
+
+/* Native dropdown lists follow the theme */
+select option { background: var(--surface); color: var(--text); }
+
+/* Browser autofill used to paint a blue/white box that ignored the theme */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill {
+  -webkit-text-fill-color: var(--text);
+  -webkit-box-shadow: 0 0 0 1000px var(--surface) inset;
+  caret-color: var(--text);
+  transition: background-color 9999s ease-in-out 0s;
+}
+
+::selection { background: color-mix(in srgb, var(--primary) 30%, transparent); }
+
+/* Smooth switching between light and dark */
+.card, .sidebar, .topbar, .input, .table th, .table td, .modal, .dropdown,
+.filter-select, .filter-search, .filter-date input, .badge, .summary-track {
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.input:focus-visible, .filter-select:focus-visible { outline: none; }
+
+/* Applications filter bar: fit on one row at common desktop widths */
+.filter-bar .filter-search { flex: 1 1 220px; }
+.filter-bar .filter-select { min-width: 128px; }
+.filter-bar .filter-date input { width: 150px; padding: 0 8px; }
+.filter-bar .filter-reset { padding: 0 12px; }
+@media (max-width: 720px) {
+  .filter-bar .filter-date input { width: auto; }
+}

@@ -1,0 +1,76 @@
+/* Responsive polish (loaded last so it wins over page styles) */
+
+/* --- Stat cards: never push the page wider than the screen --- */
+.stats-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.stats-grid.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.stat-card { min-width: 0; }
+.stat-hint { overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+
+/* Six across only on very wide screens; otherwise three */
+@media (max-width: 1600px) {
+  .stats-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 1100px) {
+  .stats-grid.four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .stats-grid, .stats-grid.four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+/* Small phones: icon above the text so labels get the full card width */
+@media (max-width: 480px) {
+  .stat-card { flex-direction: column; align-items: flex-start; gap: 10px; }
+}
+
+/* --- Top bar on small screens --- */
+.topbar-welcome { flex: 0 1 auto; }
+@media (max-width: 720px) {
+  .topbar-welcome { flex: 1; }
+  .topbar-welcome h2 { overflow: hidden; text-overflow: ellipsis; }
+  .topbar-actions { margin-left: 0; }
+}
+@media (max-width: 400px) {
+  .topbar-date { display: none; }
+  .topbar-actions { gap: 2px; }
+  .user-chevron { display: none; }
+}
+
+/* --- Page headers and buttons --- */
+@media (max-width: 560px) {
+  .page-header { align-items: stretch; }
+  .page-header-actions { width: 100%; }
+  .page-header-actions .btn, .page-header-actions .segmented { width: 100%; justify-content: center; }
+  .segmented button { flex: 1; }
+  .app-content { padding: 16px 14px 28px; }
+}
+
+/* --- Tables: a hint that they scroll sideways on narrow screens --- */
+@media (max-width: 900px) {
+  .table-wrap { -webkit-overflow-scrolling: touch; }
+  .table td:first-child { min-width: 180px; }
+}
+
+/* --- Modals fill small screens nicely --- */
+@media (max-width: 640px) {
+  .modal-head, .modal-body, .modal-foot { padding-left: 16px; padding-right: 16px; }
+  .modal-foot .btn { flex: 1; }
+}
+
+/* --- Toasts above the bottom edge on phones --- */
+@media (max-width: 640px) {
+  .toast-stack { left: 16px; right: 16px; width: auto; }
+}
+
+/* --- Filter bar on phones: From / To rows line up --- */
+@media (max-width: 720px) {
+  .filter-bar .filter-date { flex: 1 1 100%; display: grid; grid-template-columns: 44px 1fr; align-items: center; }
+  .filter-bar .filter-date input { width: 100%; }
+}
+
+/* --- Tables on narrow screens: keep cells on one line, let only the job title wrap --- */
+@media (max-width: 900px) {
+  .table th, .table td { white-space: nowrap; }
+  .table td:nth-child(2) { white-space: normal; min-width: 210px; }
+}
+
+/* --- Profile: role badge shows an icon, so hide the default dot --- */
+.profile-id .badge::before { display: none; }
