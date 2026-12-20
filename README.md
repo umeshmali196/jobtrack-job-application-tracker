@@ -1,7 +1,5 @@
 # JobTrack: Job Application Tracker
 
-A full-stack **MERN** web application that helps job seekers keep every application in one place, follow each stage of the hiring process, and see how their job search is going.
-
 > Built for the **Frigga Cloud Labs – Software Developer Intern** technical assessment.
 
 ## Table of contents
