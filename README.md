@@ -19,7 +19,7 @@ JobTrack provides a user-friendly interface with authentication, role-based acce
 9. [Testing and debugging](#9-testing-and-debugging)
 10. [Known limitations](#10-known-limitations)
 11. [AI development experience: Code0](#11-ai-development-experience-code0)
-12. [Author](#12-author)
+
 
 ---
 
