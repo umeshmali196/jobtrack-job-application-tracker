@@ -83,13 +83,7 @@ const OTHER_USERS_APPLICATIONS = {
     ]
 };
 
-const toDate = (monthsAgo, day) => {
-    const now = new Date();
-    const lastDay = new Date(now.getFullYear(), now.getMonth() - monthsAgo + 1, 0).getDate();
-    let safeDay = Math.min(day, lastDay);
-    if (monthsAgo === 0) safeDay = Math.min(safeDay, now.getDate()); // never in the future
-    return new Date(now.getFullYear(), now.getMonth() - monthsAgo, safeDay, 10, 0, 0);
-};
+const toDate = (monthsAgo, day) => new Date(2026, 11, 18 + (day % 3), 10, 0, 0);
 
 const buildApplication = (userId, row) => {
     const [company, jobTitle, location, jobType, salary, status, monthsAgo, day] = row;

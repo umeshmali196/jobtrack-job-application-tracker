@@ -220,7 +220,7 @@ async function main() {
             console.log(`  saved  ${shot.file}`);
             await page.close();
         }
-        updateReadmeScreenshots();
+        
     } finally {
         await browser.close();
     }
