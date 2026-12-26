@@ -43,8 +43,8 @@ if (!RESET_ONLY) {
 
 // ----- demo content -----
 const ACCOUNTS = [
-    { key: "admin", name: "Demo Admin", email: `demo.admin${DEMO_DOMAIN}`, role: "admin" },
-    { key: "user", name: "Demo User", email: `demo.user${DEMO_DOMAIN}`, role: "user" },
+    { key: "admin", name: "Admin", email: `demo.admin${DEMO_DOMAIN}`, role: "admin" },
+    { key: "user", name: "Umesh Mahajan", email: `demo.user${DEMO_DOMAIN}`, role: "user" },
     { key: "aarav", name: "Aarav Sharma", email: `aarav.sharma${DEMO_DOMAIN}`, role: "user" },
     { key: "diya", name: "Diya Patel", email: `diya.patel${DEMO_DOMAIN}`, role: "user" },
     { key: "kabir", name: "Kabir Singh", email: `kabir.singh${DEMO_DOMAIN}`, role: "user" }

@@ -104,33 +104,52 @@ node scripts/makeAdmin.js you@example.com
 
 ## Screenshots
 
-<!-- SCREENSHOTS:START -->
+Screens from the running application, shown with sample data.
 
-Generated with `npm run screenshots` from isolated `*_demo` data.
+### Login
+Sign in with email and password, with a Remember me option.
 
-| Screen | Image |
-|---|---|
-| Login | ![Login](docs/screenshots/01-login.png) |
-| Dashboard (light) | ![Dashboard (light)](docs/screenshots/02-dashboard-light.png) |
-| Dashboard (dark) | ![Dashboard (dark)](docs/screenshots/03-dashboard-dark.png) |
-| Applications | ![Applications](docs/screenshots/04-applications.png) |
-| Add application | ![Add application](docs/screenshots/05-add-application.png) |
-| Analytics | ![Analytics](docs/screenshots/06-analytics.png) |
-| Admin overview | ![Admin overview](docs/screenshots/07-admin-overview.png) |
-| User management | ![User management](docs/screenshots/08-admin-users.png) |
-| Mobile menu | ![Mobile menu](docs/screenshots/09-mobile.png) |
+![Login](docs/screenshots/01-login.png)
 
-<!-- SCREENSHOTS:END -->
+### Dashboard
+Application counts by status, monthly activity and recent applications for Umesh Mahajan.
 
-### Updating the screenshots
+![Dashboard light](docs/screenshots/02-dashboard-light.png)
 
-Stop the running servers, then:
+### Dark theme
+The same dashboard in dark mode.
 
-```powershell
-npm run screenshots
-```
+![Dashboard dark](docs/screenshots/03-dashboard-dark.png)
 
-The screenshot command creates repeatable sample data only in a database whose name ends in `_demo`, starts temporary local API and Vite processes, captures every screen below, and stops those processes. It generates an ephemeral credential in memory; no credential is written or displayed. It also replaces only the content between the screenshot markers in this README.
+### Applications
+Search and filter applications, then edit or delete them.
+
+![Applications](docs/screenshots/04-applications.png)
+
+### Add application
+Record the company, job title, location, salary, date, status and notes.
+
+![Add application](docs/screenshots/05-add-application.png)
+
+### Analytics
+Interview, offer and rejection rates, job types and company-wise counts.
+
+![Analytics](docs/screenshots/06-analytics.png)
+
+### Admin overview
+Platform-wide users, applications and recent activity.
+
+![Admin overview](docs/screenshots/07-admin-overview.png)
+
+### User management
+Search users, change roles and delete accounts.
+
+![User management](docs/screenshots/08-admin-users.png)
+
+### Mobile view
+Responsive layout with the navigation menu open.
+
+![Mobile](docs/screenshots/09-mobile.png)
 
 ## API reference
 

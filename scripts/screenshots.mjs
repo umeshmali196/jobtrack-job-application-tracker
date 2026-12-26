@@ -229,7 +229,7 @@ async function main() {
         stop(api);
     }
 
-    console.log(`\nDone: ${written.length} screenshots written to docs/screenshots/`);
+    console.log(`\nDone: ${SHOTS.length} screenshots written to docs/screenshots/`);
 }
 
 main().catch((error) => {
