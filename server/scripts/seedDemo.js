@@ -138,6 +138,15 @@ const run = async () => {
         });
     }
 
+    const joined = { "demo.admin": 18, "demo.user": 18, "aarav.sharma": 19, "diya.patel": 19, "kabir.singh": 20 };
+    for (const [name, day] of Object.entries(joined)) {
+        const date = new Date(2026, 11, day, 10, 0, 0);
+        await User.collection.updateOne(
+            { email: name + DEMO_DOMAIN },
+            { $set: { createdAt: date, updatedAt: date } }
+        );
+    }
+
     const rows = [];
     DEMO_USER_APPLICATIONS.forEach((r) => rows.push(buildApplication(created.user._id, r)));
     Object.entries(OTHER_USERS_APPLICATIONS).forEach(([key, list]) => {
