@@ -14,9 +14,8 @@ const app = express();
 app.use(cors({
     origin: "http://localhost:5173"
 }));
-app.use("/api/admin", adminRoutes);
-
 app.use(express.json());
+app.use("/api/admin", adminRoutes);
 
 app.get("/", (req, res) => {
     res.json({

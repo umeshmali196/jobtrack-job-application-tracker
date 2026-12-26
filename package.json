@@ -1,0 +1,14 @@
+{
+  "name": "jobtrack-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local setup and screenshot automation for JobTrack",
+  "type": "module",
+  "scripts": {
+    "setup": "npm install && npm --prefix server install && npm --prefix client install",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "devDependencies": {
+    "puppeteer": "^24.0.0"
+  }
+}
