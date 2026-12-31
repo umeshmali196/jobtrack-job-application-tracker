@@ -201,6 +201,8 @@ I installed the **Code0** extension in VS Code, opened the JobTrack repository a
 | Sending the token | `client/src/services/api.js` | Adds `Authorization: Bearer <token>` and logs out on 401 |
 | Session state | `client/src/context/AuthContext.jsx` | Handles login, logout and session restore |
 
+**Other AI tools:** Claude and Codex also helped with the application code, screenshot automation and documentation.
+
 ## Known limitations
 
 - No automated test suite is configured; the server `test` script is only its generated placeholder.
